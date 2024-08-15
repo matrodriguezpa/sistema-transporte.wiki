@@ -1,1 +1,2 @@
-Hola 
+Documentación técnica
+Documentación de usuario
